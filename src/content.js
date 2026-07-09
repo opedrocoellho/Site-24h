@@ -16,7 +16,7 @@ import {
   Wrench,
 } from 'lucide-react'
 
-export const whatsappNumber = '5511999999999'
+export const whatsappNumber = '5531984163651'
 
 export const whatsappMessage =
   'Olá! Vi o site e quero saber como ficaria uma página profissional para o meu negócio.'

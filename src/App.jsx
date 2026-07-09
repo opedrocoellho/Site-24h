@@ -383,7 +383,7 @@ function Offer() {
         </div>
         <div className="price-box">
           <span>Planos a partir de</span>
-          <strong>R$297</strong>
+          <strong>R$199</strong>
           <small>O valor pode variar conforme o tamanho da página e recursos desejados.</small>
           <Button>Quero ver minha prévia</Button>
         </div>
